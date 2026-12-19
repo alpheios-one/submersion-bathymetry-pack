@@ -1,3 +1,5 @@
+> **Moved:** this repository moved to [submersion-app/submersion-bathymetry-pack](https://github.com/submersion-app/submersion-bathymetry-pack) and is archived. The pipeline and its history live there now, and new releases are published only there. This repository stays up for reference.
+
 # submersion-bathymetry-pack
 
 Builds and publishes a bathymetry pack for inland waters: lake-bed and shore
